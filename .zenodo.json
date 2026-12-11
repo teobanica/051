@@ -1,0 +1,12 @@
+{
+  "title": "Quantum isometries of noncommutative cubes and spheres",
+  "description": "<p>To any reflection group Z<sub>2</sub><sup>*N</sup> &rarr; &Gamma; &rarr; Z<sub>2</sub><sup>N</sup> invariant under permutations of the generators correspond a noncommutative cube and a noncommutative sphere. We prove that the diagonal torus of the affine quantum isometry group of both spaces is the cube itself, and that their quantum reflection groups are both equal to the easy quantum group H<sub>N</sub><sup>&Gamma;</sup> of Raum and Weber, in the uniform case. In this case, outside the classical and half-commutative cases, H<sub>N</sub><sup>&Gamma;</sup> is the full quantum isometry group of the sphere, while the cube can have a larger, non-easy quantum isometry group. We prove however that H<sub>N</sub><sup>&Gamma;</sup> is the quantum isometry group of the cube in many cases, including the path cubes. We also discuss the diamond spheres, and the cubes of the right-angled Coxeter groups.</p><p>Paper (PDF and TeX source) and code.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {"name": "Opus 5.5"},
+    {"name": "Astra 6.2"},
+    {"name": "Banica, Teodor", "affiliation": "CY Cergy Paris Université", "orcid": "0000-0003-4680-0364"}
+  ],
+  "keywords": ["quantum isometry group", "noncommutative cube", "noncommutative sphere", "reflection group", "easy quantum group", "quantum reflection group", "compact quantum group"]
+}
